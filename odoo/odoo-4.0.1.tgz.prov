@@ -1,0 +1,35 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+apiVersion: v2
+appVersion: "18.0"
+dependencies:
+- - alias: postgresql
+  condition: postgresql.enabled
+  name: postgres
+  repository: oci://registry-1.docker.io/cloudpirates
+  version: 0.19.8
+description: An opiniated Helm Chart for deploying Odoo
+icon: https://odoocdn.com/openerp_website/static/src/img/assets/png/odoo_logo_medium.png
+maintainers:
+- - name: IMIO
+  url: https://github.com/IMIO/
+name: odoo
+sources:
+- - https://github.com/odoo/odoo
+- - https://github.com/imio/helm-charts
+- - https://github.com/imio/helm-odoo
+type: application
+version: 4.0.1
+
+...
+files:
+  odoo-4.0.1.tgz: sha256:e00c637d8f975949ef853b9f2111ebcd35c4a6e54b33d9eaf2123a6ec8eed77d
+
+-----BEGIN PGP SIGNATURE-----
+
+wrsEARYKAG0Fgmr+v44JEIAcJ/2eSKkqRRQAAAAAABwAIHNhbHRAbm90YXRpb25z
+Lm9wZW5wZ3Bqcy5vcmcFoLreSpYHFm9d/rrdTZKk4yf/l9uvluSKrNpiYa6tmRYh
+BJnQ1k+FmHXox0zZEIAcJ/2eSKkqAADwPQD/U3hA/qBwt+uGTreTlKGdXbekw3XV
+OsWSAwsrnR4MRwkBAKYsU6/Atv0LWANNKd78egE0ukkYScek3c5a8F6WjCMJ
+-----END PGP SIGNATURE-----
