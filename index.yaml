@@ -15,6 +15,30 @@ entries:
   odoo:
   - apiVersion: v2
     appVersion: "18.0"
+    created: "2026-11-30T08:13:45.359201781Z"
+    dependencies:
+    - alias: postgresql
+      condition: postgresql.enabled
+      name: postgres
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.19.8
+    description: An opiniated Helm Chart for deploying Odoo
+    digest: 65247729ff0db2666d30fe217bf3aa9c408e31b59aaf236bd6519dda21a46ad4
+    icon: https://odoocdn.com/openerp_website/static/src/img/assets/png/odoo_logo_medium.png
+    maintainers:
+    - name: IMIO
+      url: https://github.com/IMIO/
+    name: odoo
+    sources:
+    - https://github.com/odoo/odoo
+    - https://github.com/imio/helm-charts
+    - https://github.com/imio/helm-odoo
+    type: application
+    urls:
+    - https://imio.github.io/helm-charts/odoo/odoo-4.0.2.tgz
+    version: 4.0.2
+  - apiVersion: v2
+    appVersion: "18.0"
     created: "2026-11-19T09:21:20.162855038Z"
     dependencies:
     - alias: postgresql
@@ -1729,4 +1753,4 @@ entries:
     urls:
     - https://imio.github.io/helm-charts/vault-secretstore-controller/vault-secretstore-controller-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-19T09:21:20.158455006Z"
+generated: "2026-11-30T08:13:45.356486164Z"
