@@ -1646,6 +1646,27 @@ entries:
   plone:
   - apiVersion: v2
     appVersion: "6.1"
+    created: "2026-12-11T14:29:03.799313998Z"
+    description: A Helm chart for Plone CMS on Kubernetes with PostgreSQL, Solr, and
+      Memcached
+    digest: 6613fd94c84d757d616fa8b85bf1b117c0c5ec54b92a88244bd3d5797ead2fab
+    home: https://github.com/IMIO/helm-charts
+    keywords:
+    - plone
+    - zope
+    - cms
+    maintainers:
+    - email: benoit.suttor@imio.be
+      name: bsuttor
+    name: plone
+    sources:
+    - https://github.com/IMIO/plone6-k8s
+    type: application
+    urls:
+    - https://imio.github.io/helm-charts/plone/plone-0.2.0.tgz
+    version: 0.2.0
+  - apiVersion: v2
+    appVersion: "6.1"
     created: "2026-01-20T12:43:47.010076716Z"
     description: A Helm chart for Plone CMS on Kubernetes with PostgreSQL, Solr, and
       Memcached
@@ -1777,4 +1798,4 @@ entries:
     urls:
     - https://imio.github.io/helm-charts/vault-secretstore-controller/vault-secretstore-controller-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-09T08:39:25.398666447Z"
+generated: "2026-12-11T14:29:03.797308596Z"
