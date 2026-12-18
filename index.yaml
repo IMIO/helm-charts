@@ -1033,6 +1033,35 @@ entries:
   plausible-analytics:
   - apiVersion: v2
     appVersion: v3.2.2
+    created: "2026-12-18T10:15:36.587784405Z"
+    dependencies:
+    - alias: postgresql
+      condition: postgresql.enabled
+      name: postgres
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.24.1
+    description: A Helm Chart for Plausible Analytics - Simple, open-source, lightweight
+      (< 1 KB) and privacy-friendly web analytics alternative to Google Analytics.
+    digest: 7ba65e5180f8594c7f24fa70b1ef7ee8a0dfff02b5da1789294095ef70965a77
+    icon: https://plausible.io/uploads/plausible-community-edition.png
+    keywords:
+    - web analytics
+    - analytics
+    - plausible
+    maintainers:
+    - name: IMIO
+      url: https://github.com/IMIO/
+    name: plausible-analytics
+    sources:
+    - https://github.com/plausible/analytics
+    - https://github.com/imio/helm-charts
+    - https://github.com/imio/helm-plausible-analytics
+    type: application
+    urls:
+    - https://imio.github.io/helm-charts/plausible-analytics/plausible-analytics-1.0.0-beta.tgz
+    version: 1.0.0-beta
+  - apiVersion: v2
+    appVersion: v3.2.2
     created: "2026-12-11T14:55:35.773120833Z"
     dependencies:
     - alias: postgresql
@@ -1832,4 +1861,4 @@ entries:
     urls:
     - https://imio.github.io/helm-charts/vault-secretstore-controller/vault-secretstore-controller-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-11T14:55:35.764973847Z"
+generated: "2026-12-18T10:15:36.584917324Z"
