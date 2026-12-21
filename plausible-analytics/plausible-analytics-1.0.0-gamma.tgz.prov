@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+apiVersion: v2
+appVersion: v3.2.2
+dependencies:
+- - alias: postgresql
+  condition: postgresql.enabled
+  name: postgres
+  repository: oci://registry-1.docker.io/cloudpirates
+  version: 0.24.1
+description: A Helm Chart for Plausible Analytics - Simple, open-source, lightweight
+  (< 1 KB) and privacy-friendly web analytics alternative to Google Analytics.
+icon: https://plausible.io/uploads/plausible-community-edition.png
+keywords:
+- - web analytics
+- - analytics
+- - plausible
+maintainers:
+- - name: IMIO
+  url: https://github.com/IMIO/
+name: plausible-analytics
+sources:
+- - https://github.com/plausible/analytics
+- - https://github.com/imio/helm-charts
+- - https://github.com/imio/helm-plausible-analytics
+type: application
+version: 1.0.0-gamma
+
+...
+files:
+  plausible-analytics-1.0.0-gamma.tgz: sha256:f7d2529cd1c7e2a3684bf44416180b7fe03678d2ab54b69e0d75fc6a34e3201e
+
+-----BEGIN PGP SIGNATURE-----
+
+wrsEARYKAG0FgmspNBkJEIAcJ/2eSKkqRRQAAAAAABwAIHNhbHRAbm90YXRpb25z
+Lm9wZW5wZ3Bqcy5vcmdycbWOrpjnxwezFSq0ckZ3+KtvfCbF3/+MSDp03S4O3BYh
+BJnQ1k+FmHXox0zZEIAcJ/2eSKkqAAACWwD/YLLCSiZnZOujeg+/pTigV3x2LXau
+jzv2piU6eitr0t8BAM7LxJGvrSVOA0c4dLXE4rwCjMSvCqBJNlDwGqSWaTsG
+-----END PGP SIGNATURE-----
